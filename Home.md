@@ -27,3 +27,4 @@
 - https://github.com/WeareSoft/tech-interview
 - https://github.com/gyoogle/tech-interview-for-developer
 - https://github.com/Seogeurim/CS-study
+- https://github.com/SogangSpring/NewCSStudy
